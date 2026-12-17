@@ -20,4 +20,14 @@ After the sketch is done, i now need to convert the sketch into display code. it
 ![journal](images/journal/journal2.1.png)
 ![journal](images/journal/journal2.2.jpg)
 
-**Total time spent: 4.5 hours**
+**Total time spent: 5 hours**
+
+# December 16: Designed enclosure CAD assembly in fusion
+
+Spent the last few days designing the enclosure for the epaper. decided to 3d print the frame and use custom cut acrylic board for the epaper backplate and cover since it is much cheaper. the case turned out really neat and uniform. and i spent majority of the time figuring out space for screws. im excited to see how it turns out after assembling it irl!
+
+![journal](images/journal/journal3.1.png)
+![journal](images/journal/journal3.2.png)
+![journal](images/journal/journal3.3.png)
+
+**Total time spent: 6 hours**
