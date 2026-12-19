@@ -31,3 +31,12 @@ Spent the last few days designing the enclosure for the epaper. decided to 3d pr
 ![journal](images/journal/journal3.3.png)
 
 **Total time spent: 6 hours**
+
+# December 19: Coded line graph function for currency changes 
+
+I worked on the code to plot and draw graph for the currency history for the past 5 days. i had to do alot of trial and error cuz its kinda complex and ive never done it before. took some reference from online.
+
+![journal](images/journal/journal4.1.png)
+![journal](images/journal/journal4.2.png)
+
+**Total time spent: 2 hours**
