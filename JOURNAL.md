@@ -40,3 +40,12 @@ I worked on the code to plot and draw graph for the currency history for the pas
 ![journal](images/journal/journal4.2.png)
 
 **Total time spent: 2.5 hours**
+
+# December 21: Write code for connecting wifi and fetching data from worker
+
+Worked on the code to connect the esp32 to wifi and fetch all the display data and mapped the variables from my cloudflare worker which combines all api fetching into a single json. just ordered the case and acrylic board yay.
+
+![journal](images/journal/journal5.1.png)
+![journal](images/journal/journal5.2.png)
+
+**Total time spent: 1.5 hours**
