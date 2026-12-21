@@ -39,4 +39,4 @@ I worked on the code to plot and draw graph for the currency history for the pas
 ![journal](images/journal/journal4.1.png)
 ![journal](images/journal/journal4.2.png)
 
-**Total time spent: 2 hours**
+**Total time spent: 2.5 hours**
