@@ -1,1 +1,12 @@
-# epaper-news-tracker
+# epaper-news-tracker (WIP)
+
+## Bill of Material
+| Component | Variation | Quantity | Price |
+| :--- | :--- | :---: | :---: |
+| [7.3" spectra™ 6 E-Ink ePaper Display](https://www.seeedstudio.com/13-3inch-Six-Color-eInk-ePaper-Display-with-1200x1600-Pixels-p-6569.html?sensecap_affiliate=ubcJlOC&referring_service=link) | - | 1 | $149.00 |
+| [XIAO ePaper Display Board(ESP32-S3) - EE04](https://www.seeedstudio.com/XIAO-ePaper-Display-Board-ESP32-S3-EE02-p-6639.html?sensecap_affiliate=ubcJlOC&referring_service=link) | EE04 | 1 | $14.90 |
+| [606090 LiPo Battery](https://s.click.aliexpress.com/e/_c35iJfhT) | - | 1 | $8.00 |
+| JLC3DP 3D SLS Nylon print: Frame | - | 1 | $25.00 |
+| Custom cut acrylic board: Backplate | 3mm thick | 1 | $3.00 |
+| Custom cut acrylic board: Cover | 2mm thick | 1 | $3.00 |
+| **Total** | | | **$202.90** |
