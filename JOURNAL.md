@@ -49,3 +49,12 @@ Worked on the code to connect the esp32 to wifi and fetch all the display data a
 ![journal](images/journal/journal5.2.png)
 
 **Total time spent: 1.5 hours**
+
+# December 24: Write code for syncing time from ntp to schedule next update time
+
+i just noticed i cant set a fixed timer for the esp32 to wake up cuz each time esp32 wakes it takes roughly 50 second to fetch everything and update the screen. if like this the update time will just drift from time to time, so we needa calculate the time difference to set the timer for when it wakes up.
+
+![journal](images/journal/journal6.1.png)
+![journal](images/journal/journal6.2.png)
+
+**Total time spent: 1.5 hours**
