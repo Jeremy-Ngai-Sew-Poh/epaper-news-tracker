@@ -58,3 +58,12 @@ i just noticed i cant set a fixed timer for the esp32 to wake up cuz each time e
 ![journal](images/journal/journal6.2.png)
 
 **Total time spent: 1.5 hours**
+
+# December 26: Write code to connect wifi via wifimanager captive portal and set a double reset detection to trigger setup mode
+
+i installed the wifimanager library so changing wifi can be seamless and easy to do so. but opening the setup portal everytime it fails to connect to the wifi waste battery when there is no one to set it up. so i made the double press detection for the reset button to trigger setup mode to connect new wifi. it was tough cuz its my first time using this library.
+
+![journal](images/journal/journal7.1.png)
+![journal](images/journal/journal7.2.png)
+
+**Total time spent: 3 hours**
