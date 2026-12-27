@@ -15,4 +15,7 @@
 | JLC3DP 3D SLS Nylon print: Frame | - | 1 | $25.00 |
 | Custom cut acrylic board: Backplate | 3mm thick | 1 | $3.00 |
 | Custom cut acrylic board: Cover | 2mm thick | 1 | $3.00 |
-| **Total** | | | **$202.90** |
+| [M2.5 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 6mm length | 4 | $1.00 |
+| [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 12mm length | 8 | $1.00 |
+| [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 10mm length | 10 | $1.00 |
+| **Total** | | | **$205.90** |
