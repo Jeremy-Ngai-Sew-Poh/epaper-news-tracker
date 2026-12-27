@@ -67,3 +67,12 @@ i installed the wifimanager library so changing wifi can be seamless and easy to
 ![journal](images/journal/journal7.2.png)
 
 **Total time spent: 3 hours**
+
+# December 27: Designed structural ribs in fusion to prevent bowing
+
+now i have the nylon printed frame and the acrylic backplate already, but the huge problem is that the entire frame can be bowed and flexed easily, which if i installed the fragile epaper, it would crack instantly. what a morning surprize, got me a headache cuz budget was tight. but nevertheless, i designed a big rib around the perimeter and middle to stop it.
+
+![journal](images/journal/journal8.1.png)
+![journal](images/journal/journal8.2.png)
+
+**Total time spent: 1 hours**
