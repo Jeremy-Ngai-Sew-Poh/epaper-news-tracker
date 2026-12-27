@@ -1,5 +1,11 @@
 # epaper-news-tracker (WIP)
 
+## Repository Structure
+* `cad/`: Fusion assembly, 3D print file, and `.dxf` cutting file.
+* `firmware/`: Arduino IDE code for ESP32.
+* `javascript/`: Cloudflare worker code.
+* `images/`: Project images and journal
+
 ## Bill of Material
 | Component | Variation | Quantity | Price |
 | :--- | :--- | :---: | :---: |
