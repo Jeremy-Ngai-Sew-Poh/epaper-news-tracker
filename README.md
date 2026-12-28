@@ -1,4 +1,4 @@
-# epaper-news-tracker (WIP)
+# ePaper News Tracker (WIP)
 
 ## Repository Structure
 * `cad/`: Fusion assembly, 3D print file, and `.dxf` cutting file.
@@ -19,3 +19,7 @@
 | [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 12mm length | 8 | $1.00 |
 | [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 10mm length | 10 | $1.00 |
 | **Total** | | | **$205.90** |
+
+## CAD Design & Layout
+
+Designed in Autodesk Fusion.
