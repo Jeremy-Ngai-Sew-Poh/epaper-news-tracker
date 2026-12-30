@@ -53,6 +53,8 @@ Demo video: https://vimeo.com/1258716909
 | Hardware Cost | RM845.02 |
 
 ## CAD Design & Layout
+play with the assembly: https://a360.co/4kBIEJh
+
 ![CAD](images/CAD_front.png)
 ![CAD](images/CAD_back.png)
 
