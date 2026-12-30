@@ -1,7 +1,11 @@
 # ePaper News Tracker
 
+Latest news, stock market, weather at a glance on a big epaper display.
+
+To keep the ESP32 doing as little work as possible, it only does a single HTTPS request with auth token and device status headers, renders the display, and returns to deep sleep. The Cloudflare Worker does parallel API fetching, structure news format from BBC World and CNA World. 
+
 ![Img](images/hero_image.jpg)
-![Img](images/back_image.jpg)
+![Img](images/back_view.jpg)
 
 Demo video: https://vimeo.com/1258716909
 
@@ -25,6 +29,28 @@ Demo video: https://vimeo.com/1258716909
 | [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 12mm length | 8 | $1.00 |
 | [M3 flat screws](https://s.click.aliexpress.com/e/_c2RKWRcG) | 10mm length | 10 | $1.00 |
 | **Total** | | | **$209.90** |
+
+## Design
+
+### How it Works
+1. ESP32 startup: Battery check -> Double-reset detection -> Wi-Fi -> NTP -> GET/ with Auth token and telemetry headers
+2. Cloudflare Worker: Verify auth -> Parse headers -> Parallel fetch: IQAir, Yahoo Finance, BBC & CNA RSS, Gemini 3.5 Flash Lite -> Length fix retry
+3. Returns 200 OK JSON to ESP32: Render JSON variable to epaper -> NVS & RTC memory -> Deep sleep
+
+### Hardware Specification
+| Part | Specification |
+| :--- | :--- |
+| Display Panel | 13.3-inch Spectra 6 e-paper |
+| MCU & Driver | Seeed Studio XIAO ePaper EE02 (ESP32-PLUS) |
+| Power | 1S 606090 Li-Po pouch battery |
+| Front Frame | 3201PA-F SLS Nylon 3D-printed frame | 
+| Rear Enclosure | Custom laser cut 3 mm acrylic backplate and 2 mm rear cover with wall mount keyhole |
+| Stiffening | Split 4.5 mm 3D-printed structural ribs |
+| Panel Mounting | Acrylic tape |
+| Enclosure Mounting | M2.5 and M3 from various length |
+| Wall Mounting | Keyhole on back cover for M4 screws |
+| Refresh Schedule | 07:00 and 12:00 MYT, sycned via NTP |
+| Hardware Cost | RM845.02 |
 
 ## CAD Design & Layout
 ![CAD](images/CAD_front.png)
