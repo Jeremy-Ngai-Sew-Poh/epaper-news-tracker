@@ -2,7 +2,7 @@
 
 Latest news, stock market, weather at a glance on a big epaper display.
 
-To keep the ESP32 doing as little work as possible, it only does a single HTTPS request with auth token and device status headers, renders the display, and returns to deep sleep. The Cloudflare Worker does parallel API fetching, structure news format from BBC World and CNA World. 
+it only does a single HTTPS request with auth token and device status headers, renders the display, and returns to deep sleep to save battery. The Cloudflare Worker does parallel API fetching, structure news format from BBC World and CNA World on the cloud. 
 
 ![Img](images/hero_image.jpg)
 ![Img](images/back_view.jpg)
