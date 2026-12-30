@@ -1,7 +1,7 @@
-# ePaper News Tracker (WIP)
+# ePaper News Tracker
 
-![Img](images/hero_image.png)
-![Img](images/back_image.png)
+![Img](images/hero_image.jpg)
+![Img](images/back_image.jpg)
 
 Demo video: https://vimeo.com/1258716909
 
