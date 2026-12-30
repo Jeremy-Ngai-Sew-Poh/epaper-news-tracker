@@ -37,7 +37,7 @@
 Seeed_GFX display;
 Preferences prefs;
 
-bool test = true;
+bool test = false;
 
 const long GMT_OFFSET_SEC = 8 * 3600;
 const int DAYLIGHT_OFFSET_SEC = 0;
@@ -77,7 +77,7 @@ bool hasWakeDrift = false;
 String lastSavedDate = "";
 String lastSavedTime = "";
 
-BatteryState checkBattery(); 
+BatteryState checkBattery();
 bool checkDoubleReset(esp_reset_reason_t reason);
 bool runWiFiSetupPortal(WiFiManager &wm, uint32_t timeoutMs = PORTAL_TIMEOUT_MS);
 bool syncTimeNTP(uint32_t timeoutMs = 10000);
@@ -98,7 +98,7 @@ void drawLowBatteryScreen();
 void drawTextInBox(Seeed_GFX &display, int16_t x, int16_t y, int16_t w, int16_t h, const String &text, const GFXfont *font);
 void drawLineGraph(int16_t x, int16_t y, int16_t width, int16_t height, float history1, float history2, float history3, float history4, float history5);
 
-String headerTitle = "Global Pulse";
+String headerTitle = "Smart Dashboard";
 String dateDay = "Wednesday, 24 Jan 2027";
 String weatherCondition = "04n";
 int temperature = 26;
@@ -143,7 +143,7 @@ float history5 = 4.144;
 
 int aqi = 52;
 
-String creditText = "Designed & Engineered by Jeremy Ngai Sew Poh (Axcel Student Innovation Project)";
+String creditText = "ePaper News Tracker";
 String updateTime = "Updated 10:49AM";
 String battery = "67%";
 
@@ -273,7 +273,7 @@ void setup() {
   bool ntpOk = false;
 
   if (wifiOk) {
-    ntpOk = syncTimeNTP(); 
+    ntpOk = syncTimeNTP();
     if (ntpOk && esp_sleep_get_wakeup_cause() == ESP_SLEEP_WAKEUP_TIMER && expectedWakeEpoch > 0) {
       int64_t actualWakeEpoch = (int64_t)time(nullptr) - (int64_t)(millis() / 1000);
       wakeDriftSec = (int32_t)(actualWakeEpoch - expectedWakeEpoch);
@@ -353,8 +353,6 @@ void setup() {
     display.setTextColor(TFT_BLACK);
     display.setFreeFont(&Poppins_Bold26pt7b);
 
-    //display.pushImage4BPP(0, 0, 1600, 1200, grid, true);
-
     drawHeader();
     drawFooter();
     drawDivider();
@@ -401,9 +399,8 @@ void drawLowBatteryScreen() {
   display.fillScreen(TFT_WHITE);
   display.setTextColor(TFT_BLACK);
 
-  display.pushImage4BPP(60, 30, 234, 94, axcel_logo, true);
   display.setFreeFont(&Poppins_Bold26pt7b);
-  display.setCursor(355, 95);
+  display.setCursor(60, 95);
   display.print(headerTitle);
   display.pushImage4BPP(0, 135, 1600, 14, accent, true);
 
@@ -608,10 +605,8 @@ void drawAirQuality() {
 }
 
 void drawHeader() {
-  display.pushImage4BPP(60, 30, 234, 94, axcel_logo, true);
-
   display.setFreeFont(&Poppins_Bold26pt7b);
-  display.setCursor(355, 95);
+  display.setCursor(60, 95);
   display.print(headerTitle);
 
   display.setFreeFont(&Poppins_Regular15pt7b);
@@ -862,7 +857,7 @@ void drawLineGraph(int16_t x, int16_t y, int16_t width, int16_t height, float hi
 }
 
 bool connectWiFi(uint32_t timeoutMs) {
-  WiFi.begin(); 
+  WiFi.begin();
 
   Serial.print("Connecting to saved Wi-Fi");
 
@@ -894,7 +889,7 @@ bool checkDoubleReset(esp_reset_reason_t reason) {
   }
 
   if (prefs.getBool("armed", false)) {
-    prefs.putBool("armed", false); 
+    prefs.putBool("armed", false);
     prefs.end();
     return true;
   }
@@ -902,9 +897,9 @@ bool checkDoubleReset(esp_reset_reason_t reason) {
   prefs.putBool("armed", true);
   prefs.end();
 
-  digitalWrite(LED_PIN, LOW); 
+  digitalWrite(LED_PIN, LOW);
   delay(ARMED_WINDOW_MS);
-  digitalWrite(LED_PIN, HIGH); 
+  digitalWrite(LED_PIN, HIGH);
 
   prefs.begin("pulse", false);
   prefs.putBool("armed", false);
@@ -981,7 +976,7 @@ uint64_t secondsUntilNextUpdate() {
   int32_t nowSec = now.tm_hour * 3600 + now.tm_min * 60 + now.tm_sec;
   const int32_t targets[] = {
     7 * 3600 + 30,        // 07:00:30
-    12 * 3600 + 30,       // 12:00:30 
+    12 * 3600 + 30,       // 12:00:30
     (24 + 7) * 3600 + 30  // 07:00:30 tmr
   };
 
