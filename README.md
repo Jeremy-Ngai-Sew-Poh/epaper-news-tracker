@@ -9,6 +9,8 @@ it only does a single HTTPS request with auth token and device status headers, r
 
 Demo video: https://vimeo.com/1258716909
 
+It really feels like a newspaper and feel somewhat interesting and really nice to hang it on the wall, so I built it
+
 ## Repository Structure
 * `cad/`: Fusion assembly, 3D print file, and `.dxf` cutting file.
 * `firmware/`: Arduino IDE code for ESP32.
@@ -33,9 +35,9 @@ Demo video: https://vimeo.com/1258716909
 ## Design
 
 ### How it Works
-1. ESP32 startup: Battery check -> Double-reset detection -> Wi-Fi -> NTP -> GET/ with Auth token and telemetry headers
-2. Cloudflare Worker: Verify auth -> Parse headers -> Parallel fetch: IQAir, Yahoo Finance, BBC & CNA RSS, Gemini 3.5 Flash Lite -> Length fix retry
-3. Returns 200 OK JSON to ESP32: Render JSON variable to epaper -> NVS & RTC memory -> Deep sleep
+1. When ESP32 wakes up: Battery check -> Double reset detection -> Wi-Fi -> NTP -> GET/ with auth token and status headers
+2. Cloudflare worker: Verify auth -> Parse headers -> Parallel fetch: IQAir, Yahoo Finance, BBC & CNA RSS, Gemini 3.5 Flash Lite -> Length fix retry
+3. Returns 200 OK ESP32: Render JSON variable on epaper -> NVS & RTC memory -> Deep sleep
 
 ### Hardware Specification
 | Part | Specification |
@@ -53,7 +55,7 @@ Demo video: https://vimeo.com/1258716909
 | Hardware Cost | RM845.02 ($202.52) |
 
 ## CAD Design & Layout
-play with the assembly: https://a360.co/4kBIEJh
+play with the assembly here, its neat: https://a360.co/4kBIEJh
 
 ![CAD](images/CAD_front.png)
 ![CAD](images/CAD_back.png)
