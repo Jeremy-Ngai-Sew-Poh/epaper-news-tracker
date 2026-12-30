@@ -1,5 +1,10 @@
 # ePaper News Tracker (WIP)
 
+![Img](images/hero_image.png)
+![Img](images/back_image.png)
+
+Demo video: https://vimeo.com/1258716909
+
 ## Repository Structure
 * `cad/`: Fusion assembly, 3D print file, and `.dxf` cutting file.
 * `firmware/`: Arduino IDE code for ESP32.
@@ -22,5 +27,7 @@
 | **Total** | | | **$209.90** |
 
 ## CAD Design & Layout
+![CAD](images/CAD_front.png)
+![CAD](images/CAD_back.png)
 
 Designed in Autodesk Fusion.
