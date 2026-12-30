@@ -50,7 +50,7 @@ Demo video: https://vimeo.com/1258716909
 | Enclosure Mounting | M2.5 and M3 from various length |
 | Wall Mounting | Keyhole on back cover for M4 screws |
 | Refresh Schedule | 07:00 and 12:00 MYT, sycned via NTP |
-| Hardware Cost | RM845.02 |
+| Hardware Cost | RM845.02 ($202.52) |
 
 ## CAD Design & Layout
 play with the assembly: https://a360.co/4kBIEJh
