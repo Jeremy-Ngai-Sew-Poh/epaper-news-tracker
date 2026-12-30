@@ -39,7 +39,7 @@ I worked on the code to plot and draw graph for the currency history for the pas
 ![journal](images/journal/journal4.1.png)
 ![journal](images/journal/journal4.2.png)
 
-**Total time spent: 2.5 hours**
+**Total time spent: 3 hours**
 
 # December 21: Write code for connecting wifi and fetching data from worker
 
@@ -74,5 +74,22 @@ now i have the nylon printed frame and the acrylic backplate already, but the hu
 
 ![journal](images/journal/journal8.1.png)
 ![journal](images/journal/journal8.2.png)
+
+**Total time spent: 1 hours**
+
+# December 30: Add battery cut off on threshold to protect battery 
+
+i almost forgot about this safety feature lol, to protec the battery. so i wrote the code to draw the battery pill red when its under 3.7v, and show a battery charging message at 3.4v and finally stop working at 3.3v so the battery is at most protected and wont burn my house down.
+
+![journal](images/journal/journal9.1.png)
+![journal](images/journal/journal9.2.png)
+
+**Total time spent: 1.5 hours**
+
+# December 30: Wrote readme and finalise github files
+
+everything is DONE it looks so fire with the bezel. wrote some stuff on readme and exported files for github.
+
+![journal](images/journal/journal10.1.png)
 
 **Total time spent: 1 hours**
