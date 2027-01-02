@@ -14,7 +14,7 @@ It really feels like a newspaper and feel somewhat interesting and really nice t
 ## Repository Structure
 * `cad/`: Fusion assembly, 3D print file, and `.dxf` cutting file.
 * `firmware/`: Arduino IDE code for ESP32.
-* `javascript/`: Cloudflare worker code.
+* `worker/`: Cloudflare worker code.
 * `images/`: Project images and journal
 
 ## Bill of Material
